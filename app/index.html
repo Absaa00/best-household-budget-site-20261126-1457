@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hearth &amp; Home Budget — The Rivera Household</title>
+<meta name="description" content="A household budget site for the Rivera family: monthly budget, transactions, bills, savings goals and reports, all in the browser.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="#/">&#8962; Hearth &amp; Home <span>Budget</span></a>
+    <nav class="site-nav" aria-label="Sections">
+      <a href="#/" data-nav="dashboard">Dashboard</a>
+      <a href="#/transactions" data-nav="transactions">Transactions</a>
+      <a href="#/budget" data-nav="budget">Budget</a>
+      <a href="#/goals" data-nav="goals">Goals</a>
+      <a href="#/bills" data-nav="bills">Bills</a>
+      <a href="#/reports" data-nav="reports">Reports</a>
+    </nav>
+    <div class="month-switch" aria-label="Month">
+      <button id="month-prev" type="button" aria-label="Previous month">&#8249;</button>
+      <strong id="month-label">November 2026</strong>
+      <button id="month-next" type="button" aria-label="Next month">&#8250;</button>
+    </div>
+  </div>
+</header>
+<main id="app" class="page"></main>
+<footer class="site-footer">
+  <p>Hearth &amp; Home Budget — the Rivera household's money, kept on this device.
+  Figures are stored in this browser only.</p>
+  <p><button id="reset-data" type="button" class="link-button">Reset demo data</button> &middot; November 2026 budget &middot; Built as a static site, no network requests.</p>
+</footer>
+</body>
+</html>

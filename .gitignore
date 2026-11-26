@@ -1,0 +1,6 @@
+# Hearth & Home Budget — local build outputs for best-household-budget-site-20261126-1457
+out/
+bundle-*.tar.gz
+*.log
+.DS_Store
+node_modules/
